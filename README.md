@@ -108,14 +108,17 @@ Verify order details
 
 Result: The AI organizes customer problems and solutions in a clear tabular format.
 
-3. Missing Word Prompting
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b8ba8b95-a0a8-426e-bc6a-f180c3978769" />
 
-Explanation:
+
+## 3. Missing Word Prompting
+
+# Explanation:
 
 Missing word prompting provides an incomplete sentence with blanks. The AI fills in the missing words based on the given context.
 
-Prompt:
-
+# Prompt:
+```
 "Complete the following sentences related to customer support:
 
 To track an order, the customer needs an ______ ID.
@@ -125,6 +128,8 @@ A product that does not work may need ______ support.
 A successful order will have a ______ number.
 
 Customers can contact the support team to solve their ______."
+
+```
 
 Generated Output:
 
@@ -138,9 +143,11 @@ Problems
 
 Result: The AI successfully fills in the missing words using the customer support context.
 
-4. Preceding Question Prompting
+<img width="1024" height="574" alt="image" src="https://github.com/user-attachments/assets/6119018d-db2d-49a8-9c0f-03c48918c9d2" />
 
-Explanation:
+## 4. Preceding Question Prompting
+
+# Explanation:
 
 Preceding question prompting means asking a related question before giving the main instruction. It helps the AI understand the topic and provide a more relevant answer.
 
