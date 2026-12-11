@@ -3,7 +3,8 @@
 ## NAME : INDHUJA.K
 ### REGISTER NUMBER :  212225040133
 
-### Aim: To write the prompts for these following prompt types and evaluate that using any one method 1. Straightforward Prompts, 2. Tabular Format Prompting 3.Preceding Question Prompting and 4. Missing Word Prompting
+### Aim: 
+To write the prompts for these following prompt types and evaluate that using any one method 1. Straightforward Prompts, 2. Tabular Format Prompting 3.Preceding Question Prompting and 4. Missing Word Prompting
 
 ### Explanation - Any one use case from Unit 5 and generate the report for that with the unit 2 Prompt type
 
@@ -70,41 +71,15 @@ their possible causes, and solutions."
 
 Generated Output:
 
-Customer Problem
+Copy-paste this directly into Word or Excel. It will appear in **3 columns**.
 
-Possible Cause
-
-Solution
-
-Order delayed
-
-Delivery issue
-
-Check tracking status
-
-Product not working
-
-Technical issue
-
-Follow troubleshooting steps
-
-Payment failed
-
-Bank or network issue
-
-Try payment again
-
-Wrong product received
-
-Packing mistake
-
-Contact customer support
-
-Order not found
-
-Incorrect order ID
-
-Verify order details
+| Customer Problem       | Possible Cause        | Solution                     |
+| ---------------------- | --------------------- | ---------------------------- |
+| Order delayed          | Delivery issue        | Check tracking status        |
+| Product not working    | Technical issue       | Follow troubleshooting steps |
+| Payment failed         | Bank or network issue | Try payment again            |
+| Wrong product received | Packing mistake       | Contact customer support     |
+| Order not found        | Incorrect order ID    | Verify order details         |
 
 Result: The AI organizes customer problems and solutions in a clear tabular format.
 
@@ -133,13 +108,8 @@ Customers can contact the support team to solve their ______."
 
 Generated Output:
 
-Order
-
-Technical
-
-Confirmation
-
-Problems
+| Order | Technical | Confirmation | Problems |
+| ----- | --------- | ------------ | -------- |
 
 Result: The AI successfully fills in the missing words using the customer support context.
 
@@ -152,9 +122,10 @@ Result: The AI successfully fills in the missing words using the customer suppor
 Preceding question prompting means asking a related question before giving the main instruction. It helps the AI understand the topic and provide a more relevant answer.
 
 Prompt:
-
-"Why do customers contact online shopping support? What are the common problems they face?
-
+```
+"Why do customers contact online shopping support?
+What are the common problems they face?
+```
 Based on these questions, explain how an AI chatbot can help customers with order tracking, product troubleshooting, and general inquiries."
 
 Generated Output:
@@ -167,35 +138,12 @@ Result: The AI provides a relevant response by considering the preceding questio
 
 COMPARISON TABLE
 
-Prompting Technique
-
-Main Purpose
-
-Output
-
-Straightforward Prompting
-
-Direct instructions
-
-Quick responses
-
-Tabular Format Prompting
-
-Organizing information
-
-Tables
-
-Missing Word Prompting
-
-Completing sentences
-
-Filled blanks
-
-Preceding Question Prompting
-
-Providing background questions
-
-Context-based answers
+| Prompting Technique          | Main Purpose                   | Output                |
+| ---------------------------- | ------------------------------ | --------------------- |
+| Straightforward Prompting    | Direct instructions            | Quick responses       |
+| Tabular Format Prompting     | Organizing information         | Tables                |
+| Missing Word Prompting       | Completing sentences           | Filled blanks         |
+| Preceding Question Prompting | Providing background questions | Context-based answers |
 
 ### Conclusion 
 
